@@ -27,6 +27,3 @@ This portfolio website was developed to present my web development skills and pr
 
 🔹 Author
 Nimra Ashraf
-
-🔹 Author
-Nimra Ashraf
