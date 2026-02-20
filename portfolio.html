@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            min-height: 100vh;
+            background: transparent;
+        }
+
+        #myself {
+            height: 200px;
+            width: 400px;
+            padding-left: 20px;
+            text-align: justify;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+        }
+
+        #certif {
+            text-align: justify;
+        }
+
+        .main-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 40px;
+            /* gap:40px; */
+        }
+
+        .left-section,
+        .right-section {
+            width: 35%;
+        }
+
+        .center-section {
+            width: 30%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .center-section img {
+            width: 350px;
+            height: 350px;
+            border-radius: 20%;
+            margin-top: 100px;
+            border: none;
+            /* object-fit: cover; */
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 80px;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            background: rgb(231, 198, 155);
+            box-shadow: 0 10px 20px(rgba(0 0 0 0.5));
+            backdrop-filter: blur(10px);
+            z-index: 999;
+        }
+
+        .navbar-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            padding: 0 2rem;
+            max-width: 1600px;
+        }
+
+        .navbar-logo {
+            font-size: 2rem;
+            font-weight: 700;
+            color: brown;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .navbar-container {
+            display: flex;
+            text-align: center;
+            gap: 1.5em;
+            list-style: none;
+        }
+
+        .navbar-container a {
+            text-decoration: none;
+            color: brown;
+            font-size: 1.3rem;
+            font-weight: 500;
+            padding: 3px 20px;
+            border-radius: 20px;
+            border: 2px solid transparent;
+            transition: all 0.7s ease;
+            white-space: nowrap;
+        }
+
+        .navbar-container a:hover {
+            color: black;
+            background: rgba(188, 212, 229, 0.8);
+            border: 2px solid rgb(65, 25, 25);
+        }
+
+        h2 {
+            color: brown;
+            text-align: justify;
+        }
+
+        p,
+        h4,
+        a {
+            text-align: justify;
+        }
+
+        h3 {
+            text-align: justify;
+            color: black;
+            text-decoration: 2px solid underline;
+        }
+
+        a {
+            text-align: justify;
+            display: inline;
+            justify-content: space-between;
+            gap: 3.5em;
+        }
+
+        .card {
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="navbar-logo" style="font-size: xx-large;"><b>Nimra Ashraf</b></a>
+            <p style="font-size: x-large; color:brown;"><b>Front-End Developer | HTML • CSS • JavaScript</b></p>
+        </div>
+    </nav>
+    <br>
+    <br>
+    <section class="main-container">
+        <div class="left-section">
+            <h2>About Me</h2>
+            <br>
+            <p>I am a Bachelor of IT student with skills in HTML, CSS, and basic JavaScript. I enjoy building
+                responsive and user-friendly websites. I enjoy staying up-to-date with the latest trends and
+                technologies. I am excited to collaborate with clients and bring their ideas to life.</p>
+            <br>
+            <br>
+
+            <h2>Certificates</h2>
+            <br>
+            <p id="certif">I had got certificate in AI and Career Empowerment from UNIVERSITY OF MARYLAND ROBERT
+                H.SMITH SCHOOL OF BUSINESS.</p>
+            <h4 style="text-align: left;">View my certificate on :</h4>
+            <a href="#" onclick="openGitHubCertificate()">Github</a>
+            <br>
+            <a href="#" onclick="openLinkedInCertificate()">LinkedIn</a>
+            <br>
+            <br>
+
+            <h2>Contact Me</h2>
+            <br>
+            <p><strong>Email:</strong>  arslanashraf3377@gmail.com</p>
+            <br>
+            <p><strong>Contact No:</strong>  +92 336 6002394</p>
+
+        </div>
+        <br>
+        <br>
+        <div class="center-section">
+            <img src="https://images.unsplash.com/photo-1618477388954-7852f32655ec?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8d2ViJTIwZGV2ZWxvcGVyfGVufDB8fDB8fHww" >
+        </div>
+        <br>
+        <br>
+        <div class="right-section">
+            <h2>Projects</h2>
+            <br>
+            <div class="projects">
+                <div class="card">
+                    <h4 style="display: inline;">Web Calculator</h4>
+                    <p style="display: inline;"> || HTML, CSS, JavaScript </p>
+                    <br>
+                    <h4 style="display: inline;">Image Gallery Website</h4>
+                    <p style="display: inline;">|| JavaScript DOM Project</p>
+                    <br>
+                    <h4 style="display: inline;">Portfolio Website</h4>
+                    <p style="display: inline;">|| HTML, CSS, JavaScript</p>
+                    <br>
+                </div>
+                <br>
+                <label for="sites">
+                    <h4 style="color: brown;">Visit my projects here!</h4>
+                    <br>
+                    <div>
+                        <h4>Github</h4>
+                        <a href="#" onclick="openGitHubCalculator()">Web Calculator</a>
+                        <br>
+                        <a href="#" onclick="openGitHubGallery()">Web Image Gallery</a>
+                    </div>
+                    <br>
+                    <div>
+                        <h4>LinkedIn</h4>
+                        <a href="#" onclick="openLinkedInProjects()">Click to open projects!</a>
+                    </div>
+                </label>
+            </div>
+            <br>
+            <div class="resume">
+                <h2>Resume</h2>
+                <br>
+                <p>Visit my resume here</p>
+                <a href="#" onclick="openGitHubResume()">Github</a>
+                <br>
+                <a href="#" onclick="openLinkedInResume()">LinkedIn</a>
+            </div>
+        </div>
+        <br>
+    </section>
+    <script>
+        const links = document.querySelectorAll('a');
+        links.forEach((link) => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+            })
+        })
+
+        function openGitHubCalculator() {
+            window.open(
+                "https://github.com/Nimra1Ashraf/CodeAlpha_Calculator","_blank"
+            );
+        }
+
+        function openGitHubGallery() {
+            window.open(
+                "https://github.com/Nimra1Ashraf/CodeAlpha_Gallery",
+                "_blank"
+            );
+        }
+
+        
+        function openLinkedInProjects() {
+            window.open(
+                "https://www.linkedin.com/in/nimra-ashraf-095079339/details/projects/", "_blank"        
+        );
+        }
+
+        function openGitHubCertificate() {
+            window.open(
+                "https://github.com/Nimra1Ashraf/AI-Career-Empowerment-Certificate",
+                "_blank"
+            );
+        }
+        function openLinkedInCertificate() {
+            window.open(
+                "https://www.linkedin.com/posts/nimra-ashraf-095079339_ai-and-career-empowerment-activity-7415977063154823169-FZVq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFTnxDEBrwleQK0SHfJaUmTC2R65mTN1xT4",
+                "_blank"
+            );
+        }
+        function openGitHubResume() {
+            window.open(
+                "https://github.com/Nimra1Ashraf/Resume",
+                "_blank"
+            );
+        }
+        function openLinkedInResume() {
+            window.open(
+                "https://www.linkedin.com/posts/nimra-ashraf-095079339_freshgraduate-itcareers-opentowork-below-activity-7415975465527443458-zL5I?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFTnxDEBrwleQK0SHfJaUmTC2R65mTN1xT4",
+                "_blank"
+            );
+        }
+    </script>
+</body>
+
+</html>
